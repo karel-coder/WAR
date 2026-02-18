@@ -1,21 +1,39 @@
+---
+marp: true
+
 # Sun Tzu vs Machiavelli
 
-## Overview
-This presentation explores the contrasting philosophies of Sun Tzu and Niccolò Machiavelli on strategy, leadership, and statecraft. 
+## Introduction
+- Overview of strategic thinking.
+- Influence on military and political theory.
 
-## Key Points
+## Sun Tzu
+- **Key Work**: The Art of War
+- **Philosophy**: Importance of adaptability, deception, and indirect strategies.
+- **Key Principles**:
+  - Know your enemy and know yourself.
+  - Avoid direct confrontation when possible.
 
-### Sun Tzu
-- **Background**: Ancient Chinese general, military strategist, and philosopher.
-- **Key Work**: "The Art of War"
-- **Philosophy**: Emphasizes the importance of strategy over brute force, advocating for subtlety and deception in warfare.
+## Machiavelli
+- **Key Work**: The Prince
+- **Philosophy**: Emphasis on power dynamics and pragmatic, sometimes ruthless, strategies.
+- **Key Principles**:
+  - The ends justify the means.
+  - It is better to be feared than loved.
 
-### Machiavelli
-- **Background**: Italian Renaissance political philosopher and diplomat.
-- **Key Work**: "The Prince"
-- **Philosophy**: Focuses on realpolitik; believes that the ends justify the means in politics and leadership.
+## Strategic Differences
+### Approach to Conflict
+- Sun Tzu:
+  - Fluid and flexible; uses strategy over brute force.
+- Machiavelli:
+  - Focused on statecraft and manipulation.
+
+### View of Human Nature
+- Sun Tzu:
+  - Pessimistic view of opponents but optimistic about individual leaders.
+- Machiavelli:
+  - Generally skeptical and pragmatic about human nature.
 
 ## Conclusion
-Both thinkers provide valuable insights into the nature of power and strategy, albeit from vastly different cultural and temporal perspectives.  
-
-Understanding their philosophies can enhance our approach to leadership and strategy in various domains, from military to corporate environments.
+- Both thinkers offer invaluable insights.
+- Relevance in modern contexts: business, politics, and beyond.
